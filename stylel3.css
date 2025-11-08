@@ -1,0 +1,47 @@
+*{
+    font-family: 'JetBrains Mono', 'Arial';
+    
+}
+
+body{
+    background: #fafafa;
+}
+
+.black{
+    font-weight: 900px;
+}
+.image{
+    height: 300px;
+    width: 200px;
+    align-self: center;
+    margin-top: 10px ;
+   
+}
+
+.bu1,.bu2,.bu3{
+    text-decoration: none;
+    background-color: rgb(251, 255, 255);
+    border-radius: 10px;
+    
+
+}
+
+.bu1 a{
+    text-decoration: none;
+}
+
+.bu2 a{
+    text-decoration: none;
+}
+.bu3 a{
+    text-decoration: none;
+
+}
+
+
+.bu1:hover,
+.bu2:hover,.bu3:hover {
+  background-color: aqua;
+  cursor: pointer;
+}
+
